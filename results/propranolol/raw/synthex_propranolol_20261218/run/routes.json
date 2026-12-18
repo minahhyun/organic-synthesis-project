@@ -1,0 +1,100 @@
+[
+  {
+    "route": {
+      "format_version": "routejson-1.0",
+      "metadata": {},
+      "steps": [
+        {
+          "conditions": "Neutral conditions, aprotic solvent, ambient temperature.",
+          "description": "Protect the secondary alcohol as a trimethylsilyl ether",
+          "id": "S1",
+          "kind": "supporting",
+          "metadata": {},
+          "operations": [
+            {
+              "fragment_smiles": "*[Si](C)(C)(C)",
+              "map_idx": 7,
+              "op": "add_group",
+              "order": 1
+            },
+            {
+              "map_idx": 7,
+              "n": 0,
+              "op": "set_explicit_h"
+            }
+          ],
+          "rationale": "The secondary alcohol at map 7 must be protected as a silyl ether prior to the Williamson ether synthesis to prevent competing O-alkylation. This is the retrosynthetic reverse of the final deprotection step."
+        },
+        {
+          "conditions": "Basic conditions, aprotic solvent, ambient to elevated temperature.",
+          "description": "Disconnect the benzofuran-2-yl ether via retrosynthetic Williamson ether synthesis, cleaving the O9–C8 bond to yield benzofuran-2-ol and a bromoalkyl precursor",
+          "id": "S2",
+          "kind": "key",
+          "metadata": {},
+          "operations": [
+            {
+              "map_a": 9,
+              "map_b": 8,
+              "op": "break_bond"
+            },
+            {
+              "map_idx": 9,
+              "n": 1,
+              "op": "set_explicit_h"
+            },
+            {
+              "fragment_smiles": "*Br",
+              "map_idx": 8,
+              "op": "add_group",
+              "order": 1
+            }
+          ],
+          "rationale": "The ether bond between the benzofuran oxygen (O9) and the alkyl chain (C8) is disconnected retrosynthetically. The oxygen remains with the benzofuran ring to form benzofuran-2-ol, while the alkyl chain receives a bromine atom at C8 to serve as the electrophile in the forward Williamson ether synthesis. This is the key strategic disconnection that installs the benzofuran-2-yl ether linkage."
+        },
+        {
+          "conditions": "Basic conditions, aprotic solvent, ambient temperature.",
+          "description": "Remove the TMS protecting group from the secondary alcohol to reveal the free alcohol, yielding N-isopropyl-3-bromo-2-hydroxypropylamine",
+          "id": "S3",
+          "kind": "supporting",
+          "metadata": {},
+          "operations": [
+            {
+              "map_idx": 7,
+              "map_root_idx": 21,
+              "op": "remove_group"
+            },
+            {
+              "map_idx": 7,
+              "n": 1,
+              "op": "set_explicit_h"
+            }
+          ],
+          "rationale": "The TMS protecting group is removed retrosynthetically to reveal the free secondary alcohol. This is the reverse of the TMS protection step that would be performed prior to the Williamson ether synthesis in the forward direction. The resulting N-isopropyl-3-bromo-2-hydroxypropylamine is the unprotected starting material for the protection/Williamson/deprotection sequence."
+        }
+      ],
+      "target": "[CH3:1][CH:2]([CH3:3])[NH:4][CH2:5][CH:6]([OH:7])[CH2:8][O:9][c:10]1[cH:11][cH:12][cH:13][c:14]2[cH:15][cH:16][cH:17][cH:18][c:19]12"
+    },
+    "status": "ok",
+    "strategy": "Form the benzofuran-2-yl ether via Williamson ether synthesis between benzofuran-2-ol and a protected 3-bromo-2-hydroxypropyl N-isopropylamine derivative, where the secondary alcohol is protected as a silyl ether prior to alkylation and deprotected afterward.",
+    "termination": "model_finished"
+  },
+  {
+    "failure": {
+      "category": "ValueError",
+      "message": "Route Builder exhausted 2 proposals for step 3: ValueError: No valid JSON object in model response: "
+    },
+    "status": "failed",
+    "strategy": "Construct the benzofuran core via acid-catalyzed cyclization of 2-hydroxybenzaldehyde with propargyl alcohol to form 2-methylbenzofuran, followed by oxidation to benzofuran-2-ol and subsequent ether formation with the amino alcohol side chain using a Mitsunobu reaction."
+  },
+  {
+    "route": {
+      "format_version": "routejson-1.0",
+      "metadata": {},
+      "steps": [],
+      "target": "[CH3:1][CH:2]([CH3:3])[NH:4][CH2:5][CH:6]([OH:7])[CH2:8][O:9][c:10]1[cH:11][cH:12][cH:13][c:14]2[cH:15][cH:16][cH:17][cH:18][c:19]12"
+    },
+    "status": "ok",
+    "strategy": "Build the benzofuran scaffold via palladium-catalyzed Sonogashira coupling of 2-iodophenol with a protected propargyl alcohol derivative followed by intramolecular cyclization, then install the N-isopropyl amino alcohol side chain via nucleophilic substitution on a mesylated hydroxypropyl intermediate.",
+    "termination": "model_finished"
+  }
+]

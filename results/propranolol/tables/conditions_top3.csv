@@ -1,0 +1,7 @@
+﻿forward_step,model,rank,components,temperature_C,score,review_flags
+1,ASKCOS,1,티오닐 클로라이드,23.81,0.03644,
+1,ASKCOS,2,2-프로판올(이소프로판올),37.39,0.02032,
+1,ASKCOS,3,Cl 원자 표기(화학종 불명확),21.60,0.01703,
+1,Parrot,1,"solvent1: 디에틸 에터, reagent1: 수산화 칼륨",,-1.7662,
+1,Parrot,2,"solvent1: 디에틸 에터, reagent1: 수산화 나트륨",,-2.0688,
+1,Parrot,3,solvent1: 디에틸 에터,,-2.3152,

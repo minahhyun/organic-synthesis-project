@@ -1,0 +1,28 @@
+{
+  "runs": [
+    {
+      "structure_type": "neutral",
+      "mopac_method": "AM1 OPT ESP POTWRT AUX",
+      "charge": 0,
+      "input": "analysis\\propranolol_esp_dsv2025\\outputs\\potwrt\\propranolol_neutral_potwrt.mop",
+      "status": "COMPLETED",
+      "started_unix": 1797606021.410438,
+      "exit_code": 0,
+      "finished_unix": 1797606024.3614204,
+      "output_file": "analysis\\propranolol_esp_dsv2025\\outputs\\potwrt\\propranolol_neutral_potwrt.out",
+      "esp_map_file": "analysis\\propranolol_esp_dsv2025\\outputs\\potwrt\\propranolol_neutral_potwrt.esp"
+    },
+    {
+      "structure_type": "protonated",
+      "mopac_method": "AM1 OPT ESP POTWRT AUX",
+      "charge": 1,
+      "input": "analysis\\propranolol_esp_dsv2025\\outputs\\potwrt\\propranolol_protonated_potwrt.mop",
+      "status": "COMPLETED",
+      "started_unix": 1797606024.3642268,
+      "exit_code": 0,
+      "finished_unix": 1797606026.2574093,
+      "output_file": "analysis\\propranolol_esp_dsv2025\\outputs\\potwrt\\propranolol_protonated_potwrt.out",
+      "esp_map_file": "analysis\\propranolol_esp_dsv2025\\outputs\\potwrt\\propranolol_protonated_potwrt.esp"
+    }
+  ]
+}

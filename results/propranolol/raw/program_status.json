@@ -1,0 +1,178 @@
+{
+  "schema_version": 1,
+  "checked_at_utc": "2026-12-18T07:13:33.208141+00:00",
+  "target": "results\\propranolol",
+  "tools": {
+    "AiZynthFinder": {
+      "status": "output_present",
+      "schema_status": "valid",
+      "schema_errors": [],
+      "execution_status": "completed",
+      "run_evidence": {
+        "status": "completed",
+        "exit_code": 0,
+        "target_smiles": "CC(C)NCC(O)COc1cccc2ccccc12",
+        "output": "aizynthfinder_run_20261218.json",
+        "log": "aizynthfinder_run_20261218.log",
+        "solved_routes": 36,
+        "top_candidate": "one step; both precursor nodes marked in ZINC stock"
+      },
+      "required_files": [
+        "aizynth_summary.json",
+        "aizynth_plain_summary.json",
+        "aizynth_route.json",
+        "aizynth_catalog_stock.json",
+        "route_reactions.json"
+      ],
+      "present_files": [
+        "aizynth_summary.json",
+        "aizynth_plain_summary.json",
+        "aizynth_route.json",
+        "aizynth_catalog_stock.json",
+        "route_reactions.json"
+      ],
+      "missing_files": [],
+      "execution_claim": "not_inferred_from_file_presence"
+    },
+    "ASKCOS": {
+      "status": "output_present",
+      "schema_status": "valid",
+      "schema_errors": [],
+      "execution_status": "completed",
+      "run_evidence": {
+        "status": "completed",
+        "exit_code": 0,
+        "endpoints": {
+          "v2_GRAPH": {
+            "http_status": 200,
+            "response": "askcos_v2_graph_propranolol_20261218_response.json"
+          },
+          "v2_FP": {
+            "http_status": 200,
+            "response": "askcos_v2_fp_propranolol_20261218_response.json"
+          }
+        },
+        "v1": {
+          "http_status": 200,
+          "included_in_canonical_integration": false,
+          "note": "v1 response reactant echo included product text after >>; v2 outputs used instead"
+        }
+      },
+      "required_files": [
+        "askcos_raw.json"
+      ],
+      "present_files": [
+        "askcos_raw.json"
+      ],
+      "missing_files": [],
+      "execution_claim": "not_inferred_from_file_presence"
+    },
+    "Parrot": {
+      "status": "output_present",
+      "schema_status": "valid",
+      "schema_errors": [],
+      "execution_status": "completed",
+      "run_evidence": {
+        "status": "completed",
+        "exit_code": 0,
+        "repository_revision": "0fb2325567e21011589641544e32427c8244e2a9",
+        "output": "parrot_linked_repo_propranolol_20261218.csv",
+        "log": "parrot_linked_repo_propranolol_20261218.log",
+        "windows_compatibility_wrapper": "parrot_linked_repo_compat.py"
+      },
+      "required_files": [
+        "parrot_raw.csv"
+      ],
+      "present_files": [
+        "parrot_raw.csv"
+      ],
+      "missing_files": [],
+      "execution_claim": "not_inferred_from_file_presence"
+    },
+    "RXN Yield": {
+      "status": "output_present",
+      "schema_status": "valid",
+      "schema_errors": [],
+      "execution_status": "completed",
+      "run_evidence": {
+        "status": "completed",
+        "exit_code": 0,
+        "output": "rxn_yield_propranolol_20261218.json",
+        "applicable": false,
+        "note": "raw model output only; not reported as yield"
+      },
+      "required_files": [
+        "rxn_yield_route_results.json"
+      ],
+      "present_files": [
+        "rxn_yield_route_results.json"
+      ],
+      "missing_files": [],
+      "execution_claim": "not_inferred_from_file_presence"
+    },
+    "DRFP": {
+      "status": "output_present",
+      "schema_status": "valid",
+      "schema_errors": [],
+      "execution_status": "completed",
+      "run_evidence": {
+        "status": "completed",
+        "exit_code": 0,
+        "output": "drfp_fingerprints.json",
+        "n_bits": 2048,
+        "note": "fingerprint output; no yield regressor run"
+      },
+      "required_files": [
+        "drfp_fingerprints.json"
+      ],
+      "present_files": [
+        "drfp_fingerprints.json"
+      ],
+      "missing_files": [],
+      "execution_claim": "not_inferred_from_file_presence"
+    },
+    "SynthEx": {
+      "status": "output_present",
+      "schema_status": "valid",
+      "schema_errors": [],
+      "execution_status": "completed",
+      "run_evidence": {
+        "status": "completed",
+        "exit_code": 0,
+        "provider": "Upstage",
+        "model": "solar-pro4",
+        "initial_attempt_exit_code": 2,
+        "resume_exit_code": 0,
+        "manifest_status": "complete",
+        "completed_stages": [
+          "strategies",
+          "routes",
+          "reviewed_routes",
+          "analyses",
+          "stitched_routes"
+        ],
+        "output": "synthex_propranolol_20261218/run/manifest.json",
+        "interpretation": "structure mismatch flagged by route review; stitched_routes.json is empty"
+      },
+      "required_files": [
+        "synthex_raw.json"
+      ],
+      "present_files": [
+        "synthex_raw.json"
+      ],
+      "missing_files": [],
+      "execution_claim": "not_inferred_from_file_presence"
+    }
+  },
+  "collector": {
+    "status": "completed",
+    "optional_yield_files_present": [],
+    "optional_yield_schema_errors": [],
+    "missing_project_files": [],
+    "legacy_schema_errors": [],
+    "note": "Yield-BERT and DRFP-based yield-model files are optional; they are distinct from the six required tools' outputs.",
+    "exit_code": 0
+  },
+  "run_log_file": "results\\propranolol\\raw\\program_run_status.json",
+  "manifest_staged_files": []
+}

@@ -1,0 +1,21 @@
+{
+  "status": "COMPLETED",
+  "return_code": 0,
+  "runtime_seconds": 4.147899627685547,
+  "method": "AM1 OPT ESP POTWRT AUX CHARGE=1",
+  "smiles": "CC(C)[NH2+]C[C@@H](O)COc1cccc2ccccc12",
+  "formula": "C16H22NO2+",
+  "formal_charge": 1,
+  "chiral_centers": [
+    [
+      5,
+      "R"
+    ]
+  ],
+  "input": "analysis\\propranolol_esp_dsv2025\\outputs\\matched_stereo\\propranolol_protonated_R_esp.mop",
+  "output": "analysis\\propranolol_esp_dsv2025\\outputs\\matched_stereo\\propranolol_protonated_R_esp.out",
+  "arc": "analysis\\propranolol_esp_dsv2025\\outputs\\matched_stereo\\propranolol_protonated_R_esp.arc",
+  "esp_map": "analysis\\propranolol_esp_dsv2025\\outputs\\matched_stereo\\propranolol_protonated_R_esp.esp",
+  "stdout": "analysis\\propranolol_esp_dsv2025\\logs\\matched_stereo\\protonated_R_stdout.log",
+  "stderr": "analysis\\propranolol_esp_dsv2025\\logs\\matched_stereo\\protonated_R_stderr.log"
+}

@@ -1,0 +1,2 @@
+﻿forward_step,id,yieldbert_raw_percent,drfp_raw_percent,drfp_tree_std_pp,yieldbert_applicable,drfp_applicable,reported_yield_percent,rxn_yield_raw_model_output,rxn_yield_output_scale,rxn_yield_applicable
+1,propranolol-aizynth-top1-step1,,,,,,,-1.1916269063949585,Raw regression output; numeric scale is not converted or confirmed as a percentage,False

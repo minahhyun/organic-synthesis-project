@@ -1,0 +1,38 @@
+﻿{
+    "recorded_at_local":  "2026-12-19T00:53:54+09:00",
+    "recorded_at_utc":  "2026-12-18T15:53:54Z",
+    "execution_date_local":  "2026-12-19",
+    "timezone":  "Korea Standard Time",
+    "service":  "US EPA official EPI Suite BETA web app, https://episuite.dev/EpiWebSuite/#/",
+    "official_epa_notice":  "https://www.epa.gov/tsca-screening-tools/epi-suitetm-estimation-program-interface",
+    "app_version":  "EPI Suite BETA v1.0 (per EPA notice)",
+    "api_info_version":  "EPI Suite CLI API 1.1.0 (API info document)",
+    "api_health_at_check":  {
+                                "status":  "degraded",
+                                "requestHandlingHealthy":  false,
+                                "estimationAvailable":  true,
+                                "estimateActive":  false,
+                                "note":  "API info reported degraded status, but this submitted request returned HTTP 200 and complete model outputs"
+                            },
+    "request_method":  "GET",
+    "request_url":  "https://episuite.dev/api/submit?smiles=CC(C)NCC(O)COc1cccc2ccccc12\u0026modules=physicalProperties%2CwaterSolubilityFromLogKow%2CwaterSolubilityFromWaterNt",
+    "http_status":  200,
+    "authentication":  "No authentication required for this public request",
+    "input":  {
+                  "molecule":  "Propranolol",
+                  "form":  "neutral",
+                  "smiles":  "CC(C)NCC(O)COc1cccc2ccccc12"
+              },
+    "modules":  [
+                    "physicalProperties",
+                    "waterSolubilityFromLogKow",
+                    "waterSolubilityFromWaterNt"
+                ],
+    "returned_models":  {
+                            "physicalProperties":  "MPBPWIN v1.44",
+                            "waterSolubilityFromLogKow":  "WSKOWWIN v1.43",
+                            "waterSolubilityFromWaterNt":  "WATERNT v1.0"
+                        },
+    "raw_response_file":  "raw/epi_websuite_propranolol_20261219_response.json",
+    "status":  "COMPLETED_HTTP_200"
+}

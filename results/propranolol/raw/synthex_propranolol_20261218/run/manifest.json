@@ -1,0 +1,365 @@
+{
+  "format_version": "run-manifest-1.0",
+  "run_id": "4be3ad3e80a3c124",
+  "target": "CC(C)NCC(O)COc1cccc2ccccc12",
+  "target_id": "propranolol",
+  "constraint": null,
+  "input_sha256": "6eb2a5c38f913386739267071d12b9dd77f034853a640a0d6c37032be57a4699",
+  "config": {
+    "format_version": "synthex-config-1.0",
+    "profile": "manuscript",
+    "llm": {
+      "provider": "upstage",
+      "model": "solar-pro4",
+      "use_vertex_ai": false,
+      "timeout_seconds": 600.0,
+      "max_attempts": 3,
+      "thinking_level": "high"
+    },
+    "agents": {
+      "strategy_count": 3,
+      "route_step_limit": 12,
+      "route_proposal_attempts": 2,
+      "edit_iteration_limit": 2,
+      "editor_turn_limit": 30,
+      "strategy_temperature": 0.1,
+      "route_temperature": 0.3,
+      "critic_temperature": 0.1,
+      "editor_temperature": 0.3,
+      "analyst_temperature": 0.3,
+      "strategy_thinking_level": "high",
+      "route_thinking_level": "high",
+      "critic_thinking_level": "medium",
+      "editor_thinking_level": "medium",
+      "analyst_thinking_level": "medium"
+    },
+    "completion": {
+      "enabled": false,
+      "aizynthfinder_config": "[external local path omitted]",
+      "stocks": null,
+      "expansion_policies": null,
+      "filter_policies": null,
+      "budget": {
+        "max_transforms": 6,
+        "iteration_limit": 500,
+        "time_limit": 1200,
+        "return_first": true
+      }
+    },
+    "external_asset_manifest": "[external local path omitted]"
+  },
+  "config_sha256": "8e81a99214e4f0104b925068beee899333b5b43f7747844db34f77594a931bf6",
+  "code_revision": "e4ff392ef0e9bdd58799922444901d6e76e5e6fd+dirty",
+  "dependency_versions": {
+    "synthex": "0.1.0",
+    "aizynthfinder": "4.4.1",
+    "google-genai": "1.75.0",
+    "pydantic": "2.14.3",
+    "rdkit": "2023.9.6"
+  },
+  "dependency_lock_sha256": "73279d5062067ab4c36eeb665882128fac1351a0a43bba3b3accfc53c5d4fc3f",
+  "provider": "upstage",
+  "model": "solar-pro4",
+  "prompt_versions": {
+    "strategy_generator": "strategy-generator-v1",
+    "route_builder": "route-builder-reactionjson-v2",
+    "critic": "critic-v2-atom-accounting",
+    "editor": "editor-v1",
+    "analyst": "analyst-v1"
+  },
+  "prompt_sha256": {
+    "strategy_generator": "7d1576d28634c7ec5f2b6fa8965d3b0dcbb2f981a25674a0437ce73cc10370ec",
+    "route_builder": "30964ffc3e4e4f8012dc6dff32f538ba243c1a4b011f991014fa3627b142e48f",
+    "critic": "7a22d3f990d6973926d4daf6f0bffed06197a1c5ac72025c9ebd728c83513f9d",
+    "editor": "071f9055b023b0f2443f59d36ada60819841e923f1102a7710675059ed28b023",
+    "analyst": "66287e23f36fa03d13839cbd0a81046fb820f6772321a0105b141e0e03ea6d5d"
+  },
+  "external_assets": {
+    "aizynthfinder_config": "66b5ce4fc33114f8dff0682d0278e83f8a95bcf556069002236893edd827929e",
+    "asset_manifest": "acb2622b6c61911f59eaceeed35f48fb7f2e26d806236f10b41b71e52cdea916",
+    "asset:uspto_model.onnx": "bd0a3cb74cd7068de474c8fb789a00a66bc42c75636d66510ccac585ebe928f8",
+    "asset:uspto_templates.csv.gz": "a4f1945e90cfa195538320833d68aed38f14e2fcc2f8afb5d958bc920edcafbe",
+    "asset:uspto_ringbreaker_model.onnx": "1bf0690352d9e9212d7dbe8b35649caf74f73ef0b30edefdfdac37fce38085be",
+    "asset:uspto_ringbreaker_templates.csv.gz": "5616a056454b10a2f044e69e027422128986856ebd958541a3bf9f837e3a0d14",
+    "asset:uspto_filter_model.onnx": "ad29aa32bdfcbe37065045546493806cf04899c55386c438905d83fb14bb6320",
+    "asset:zinc_stock.hdf5": "99d39a6f807c3e815487500bafc2b4a9dc66a31af189e3b1776874fb0d4a188d"
+  },
+  "stage_configs": {
+    "strategies": {
+      "format_version": "synthex-config-1.0",
+      "profile": "manuscript",
+      "llm": {
+        "provider": "upstage",
+        "model": "solar-pro4",
+        "use_vertex_ai": false,
+        "timeout_seconds": 600.0,
+        "max_attempts": 3,
+        "thinking_level": "high"
+      },
+      "agents": {
+        "strategy_count": 3,
+        "route_step_limit": 12,
+        "route_proposal_attempts": 2,
+        "edit_iteration_limit": 2,
+        "editor_turn_limit": 30,
+        "strategy_temperature": 0.1,
+        "route_temperature": 0.3,
+        "critic_temperature": 0.1,
+        "editor_temperature": 0.3,
+        "analyst_temperature": 0.3,
+        "strategy_thinking_level": "high",
+        "route_thinking_level": "high",
+        "critic_thinking_level": "medium",
+        "editor_thinking_level": "medium",
+        "analyst_thinking_level": "medium"
+      },
+      "completion": {
+        "enabled": false,
+        "aizynthfinder_config": "[external local path omitted]",
+        "stocks": null,
+        "expansion_policies": null,
+        "filter_policies": null,
+        "budget": {
+          "max_transforms": 6,
+          "iteration_limit": 500,
+          "time_limit": 1200,
+          "return_first": true
+        }
+      },
+      "external_asset_manifest": "[external local path omitted]"
+    },
+    "routes": {
+      "format_version": "synthex-config-1.0",
+      "profile": "manuscript",
+      "llm": {
+        "provider": "upstage",
+        "model": "solar-pro4",
+        "use_vertex_ai": false,
+        "timeout_seconds": 600.0,
+        "max_attempts": 3,
+        "thinking_level": "high"
+      },
+      "agents": {
+        "strategy_count": 3,
+        "route_step_limit": 12,
+        "route_proposal_attempts": 2,
+        "edit_iteration_limit": 2,
+        "editor_turn_limit": 30,
+        "strategy_temperature": 0.1,
+        "route_temperature": 0.3,
+        "critic_temperature": 0.1,
+        "editor_temperature": 0.3,
+        "analyst_temperature": 0.3,
+        "strategy_thinking_level": "high",
+        "route_thinking_level": "high",
+        "critic_thinking_level": "medium",
+        "editor_thinking_level": "medium",
+        "analyst_thinking_level": "medium"
+      },
+      "completion": {
+        "enabled": false,
+        "aizynthfinder_config": "[external local path omitted]",
+        "stocks": null,
+        "expansion_policies": null,
+        "filter_policies": null,
+        "budget": {
+          "max_transforms": 6,
+          "iteration_limit": 500,
+          "time_limit": 1200,
+          "return_first": true
+        }
+      },
+      "external_asset_manifest": "[external local path omitted]"
+    },
+    "reviewed_routes": {
+      "format_version": "synthex-config-1.0",
+      "profile": "manuscript",
+      "llm": {
+        "provider": "upstage",
+        "model": "solar-pro4",
+        "use_vertex_ai": false,
+        "timeout_seconds": 600.0,
+        "max_attempts": 3,
+        "thinking_level": "high"
+      },
+      "agents": {
+        "strategy_count": 3,
+        "route_step_limit": 12,
+        "route_proposal_attempts": 2,
+        "edit_iteration_limit": 2,
+        "editor_turn_limit": 30,
+        "strategy_temperature": 0.1,
+        "route_temperature": 0.3,
+        "critic_temperature": 0.1,
+        "editor_temperature": 0.3,
+        "analyst_temperature": 0.3,
+        "strategy_thinking_level": "high",
+        "route_thinking_level": "high",
+        "critic_thinking_level": "medium",
+        "editor_thinking_level": "medium",
+        "analyst_thinking_level": "medium"
+      },
+      "completion": {
+        "enabled": false,
+        "aizynthfinder_config": "[external local path omitted]",
+        "stocks": null,
+        "expansion_policies": null,
+        "filter_policies": null,
+        "budget": {
+          "max_transforms": 6,
+          "iteration_limit": 500,
+          "time_limit": 1200,
+          "return_first": true
+        }
+      },
+      "external_asset_manifest": "[external local path omitted]"
+    },
+    "analyses": {
+      "format_version": "synthex-config-1.0",
+      "profile": "manuscript",
+      "llm": {
+        "provider": "upstage",
+        "model": "solar-pro4",
+        "use_vertex_ai": false,
+        "timeout_seconds": 600.0,
+        "max_attempts": 3,
+        "thinking_level": "high"
+      },
+      "agents": {
+        "strategy_count": 3,
+        "route_step_limit": 12,
+        "route_proposal_attempts": 2,
+        "edit_iteration_limit": 2,
+        "editor_turn_limit": 30,
+        "strategy_temperature": 0.1,
+        "route_temperature": 0.3,
+        "critic_temperature": 0.1,
+        "editor_temperature": 0.3,
+        "analyst_temperature": 0.3,
+        "strategy_thinking_level": "high",
+        "route_thinking_level": "high",
+        "critic_thinking_level": "medium",
+        "editor_thinking_level": "medium",
+        "analyst_thinking_level": "medium"
+      },
+      "completion": {
+        "enabled": false,
+        "aizynthfinder_config": "[external local path omitted]",
+        "stocks": null,
+        "expansion_policies": null,
+        "filter_policies": null,
+        "budget": {
+          "max_transforms": 6,
+          "iteration_limit": 500,
+          "time_limit": 1200,
+          "return_first": true
+        }
+      },
+      "external_asset_manifest": "[external local path omitted]"
+    },
+    "stitched_routes": {
+      "format_version": "synthex-config-1.0",
+      "profile": "manuscript",
+      "llm": {
+        "provider": "upstage",
+        "model": "solar-pro4",
+        "use_vertex_ai": false,
+        "timeout_seconds": 600.0,
+        "max_attempts": 3,
+        "thinking_level": "high"
+      },
+      "agents": {
+        "strategy_count": 3,
+        "route_step_limit": 12,
+        "route_proposal_attempts": 2,
+        "edit_iteration_limit": 2,
+        "editor_turn_limit": 30,
+        "strategy_temperature": 0.1,
+        "route_temperature": 0.3,
+        "critic_temperature": 0.1,
+        "editor_temperature": 0.3,
+        "analyst_temperature": 0.3,
+        "strategy_thinking_level": "high",
+        "route_thinking_level": "high",
+        "critic_thinking_level": "medium",
+        "editor_thinking_level": "medium",
+        "analyst_thinking_level": "medium"
+      },
+      "completion": {
+        "enabled": false,
+        "aizynthfinder_config": "[external local path omitted]",
+        "stocks": null,
+        "expansion_policies": null,
+        "filter_policies": null,
+        "budget": {
+          "max_transforms": 6,
+          "iteration_limit": 500,
+          "time_limit": 1200,
+          "return_first": true
+        }
+      },
+      "external_asset_manifest": "[external local path omitted]"
+    }
+  },
+  "stage_config_sha256": {
+    "strategies": "8e81a99214e4f0104b925068beee899333b5b43f7747844db34f77594a931bf6",
+    "routes": "8e81a99214e4f0104b925068beee899333b5b43f7747844db34f77594a931bf6",
+    "reviewed_routes": "8e81a99214e4f0104b925068beee899333b5b43f7747844db34f77594a931bf6",
+    "analyses": "8e81a99214e4f0104b925068beee899333b5b43f7747844db34f77594a931bf6",
+    "stitched_routes": "8e81a99214e4f0104b925068beee899333b5b43f7747844db34f77594a931bf6"
+  },
+  "llm_usage": {
+    "calls": 36,
+    "input_tokens": 218729,
+    "cached_input_tokens": 0,
+    "output_tokens": 310131,
+    "thought_tokens": 0,
+    "total_tokens": 528860
+  },
+  "stage_durations_seconds": {
+    "strategies": 8.977974,
+    "routes": 749.621083,
+    "reviewed_routes": 313.907915,
+    "analyses": 59.364453,
+    "stitched_routes": 0.007917
+  },
+  "status": "complete",
+  "current_stage": "complete",
+  "completed_stages": [
+    "strategies",
+    "routes",
+    "reviewed_routes",
+    "analyses",
+    "stitched_routes"
+  ],
+  "artifacts": {
+    "strategies": {
+      "path": "strategies.json",
+      "sha256": "6b5d9aa719a3a38929444ac5ae1fa428394db7077443dc7f620cefd42d8c49a6",
+      "parent_sha256": null
+    },
+    "routes": {
+      "path": "routes.json",
+      "sha256": "ae15d1effdbdf29eb99a4eae7f7b9bb0578ec7715b809d3aecc0b30c6334b9b2",
+      "parent_sha256": "6b5d9aa719a3a38929444ac5ae1fa428394db7077443dc7f620cefd42d8c49a6"
+    },
+    "reviewed_routes": {
+      "path": "reviewed_routes.json",
+      "sha256": "992f29e48782ebbf7cb017a84a5ad598bd089cf0f90aa46ce2c51c693ad9de6b",
+      "parent_sha256": "ae15d1effdbdf29eb99a4eae7f7b9bb0578ec7715b809d3aecc0b30c6334b9b2"
+    },
+    "analyses": {
+      "path": "analyses.json",
+      "sha256": "ed57f2fc8a7d4fba3e9aebff6ae250fb1100e30c988e77f86c292089d5dbdfe2",
+      "parent_sha256": "992f29e48782ebbf7cb017a84a5ad598bd089cf0f90aa46ce2c51c693ad9de6b"
+    },
+    "stitched_routes": {
+      "path": "stitched_routes.json",
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "parent_sha256": "ed57f2fc8a7d4fba3e9aebff6ae250fb1100e30c988e77f86c292089d5dbdfe2"
+    }
+  },
+  "failure": null,
+  "created_at": "2026-12-18T06:41:27.894614+00:00",
+  "updated_at": "2026-12-18T07:01:29.043758+00:00"
+}

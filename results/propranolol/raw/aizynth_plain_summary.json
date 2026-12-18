@@ -1,0 +1,15 @@
+{
+  "selected_expansion_policy": "uspto",
+  "selected_stock": "zinc",
+  "limits": {
+    "iteration_limit": 100,
+    "time_limit_seconds": null
+  },
+  "statistics": {
+    "top_score": 0.9976287063411217,
+    "number_of_steps": 1,
+    "precursors_in_stock": "CC(C)N1CC(O)C1, Oc1cccc2ccccc12"
+  },
+  "multistep_solved_route_indices": [],
+  "note": "CLI log did not expose a configured time limit or seed."
+}

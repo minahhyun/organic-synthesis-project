@@ -1,0 +1,70 @@
+{
+  "AiZynthFinder": {
+    "status": "completed",
+    "exit_code": 0,
+    "target_smiles": "CC(C)NCC(O)COc1cccc2ccccc12",
+    "output": "aizynthfinder_run_20261218.json",
+    "log": "aizynthfinder_run_20261218.log",
+    "solved_routes": 36,
+    "top_candidate": "one step; both precursor nodes marked in ZINC stock"
+  },
+  "ASKCOS": {
+    "status": "completed",
+    "exit_code": 0,
+    "endpoints": {
+      "v2_GRAPH": {
+        "http_status": 200,
+        "response": "askcos_v2_graph_propranolol_20261218_response.json"
+      },
+      "v2_FP": {
+        "http_status": 200,
+        "response": "askcos_v2_fp_propranolol_20261218_response.json"
+      }
+    },
+    "v1": {
+      "http_status": 200,
+      "included_in_canonical_integration": false,
+      "note": "v1 response reactant echo included product text after >>; v2 outputs used instead"
+    }
+  },
+  "Parrot": {
+    "status": "completed",
+    "exit_code": 0,
+    "repository_revision": "0fb2325567e21011589641544e32427c8244e2a9",
+    "output": "parrot_linked_repo_propranolol_20261218.csv",
+    "log": "parrot_linked_repo_propranolol_20261218.log",
+    "windows_compatibility_wrapper": "parrot_linked_repo_compat.py"
+  },
+  "RXN Yield": {
+    "status": "completed",
+    "exit_code": 0,
+    "output": "rxn_yield_propranolol_20261218.json",
+    "applicable": false,
+    "note": "raw model output only; not reported as yield"
+  },
+  "DRFP": {
+    "status": "completed",
+    "exit_code": 0,
+    "output": "drfp_fingerprints.json",
+    "n_bits": 2048,
+    "note": "fingerprint output; no yield regressor run"
+  },
+  "SynthEx": {
+    "status": "completed",
+    "exit_code": 0,
+    "provider": "Upstage",
+    "model": "solar-pro4",
+    "initial_attempt_exit_code": 2,
+    "resume_exit_code": 0,
+    "manifest_status": "complete",
+    "completed_stages": [
+      "strategies",
+      "routes",
+      "reviewed_routes",
+      "analyses",
+      "stitched_routes"
+    ],
+    "output": "synthex_propranolol_20261218/run/manifest.json",
+    "interpretation": "structure mismatch flagged by route review; stitched_routes.json is empty"
+  }
+}

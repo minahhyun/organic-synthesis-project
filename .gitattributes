@@ -1,0 +1,15 @@
+* text=auto eol=lf
+*.docx binary
+*.pdf binary
+*.png binary
+
+# Preserve fixed-column spacing in raw scientific output
+*.out whitespace=-trailing-space,-blank-at-eof
+*.aux whitespace=-trailing-space,-blank-at-eof
+*.arc whitespace=-trailing-space,-blank-at-eof
+*.esp whitespace=-trailing-space,-blank-at-eof
+*.esr whitespace=-trailing-space,-blank-at-eof
+*.res whitespace=-trailing-space,-blank-at-eof
+*.grd whitespace=-trailing-space,-blank-at-eof
+*.log whitespace=-blank-at-eof
+analysis/mopac_charges_20261218/mopac_esp_test_reference.txt whitespace=-trailing-space,-blank-at-eof

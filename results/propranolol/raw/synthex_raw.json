@@ -1,0 +1,47 @@
+{
+  "provider": "upstage",
+  "model": "solar-pro4",
+  "target": "CC(C)NCC(O)COc1cccc2ccccc12",
+  "run_id": "4be3ad3e80a3c124",
+  "status": "complete",
+  "completed_stages": [
+    "strategies",
+    "routes",
+    "reviewed_routes",
+    "analyses",
+    "stitched_routes"
+  ],
+  "current_stage": "complete",
+  "failure": null,
+  "llm_usage": {
+    "calls": 36,
+    "input_tokens": 218729,
+    "cached_input_tokens": 0,
+    "output_tokens": 310131,
+    "thought_tokens": 0,
+    "total_tokens": 528860
+  },
+  "strategy_candidates": [
+    "Form the benzofuran-2-yl ether via Williamson ether synthesis between benzofuran-2-ol and a protected 3-bromo-2-hydroxypropyl N-isopropylamine derivative, where the secondary alcohol is protected as a silyl ether prior to alkylation and deprotected afterward.",
+    "Construct the benzofuran core via acid-catalyzed cyclization of 2-hydroxybenzaldehyde with propargyl alcohol to form 2-methylbenzofuran, followed by oxidation to benzofuran-2-ol and subsequent ether formation with the amino alcohol side chain using a Mitsunobu reaction.",
+    "Build the benzofuran scaffold via palladium-catalyzed Sonogashira coupling of 2-iodophenol with a protected propargyl alcohol derivative followed by intramolecular cyclization, then install the N-isopropyl amino alcohol side chain via nucleophilic substitution on a mesylated hydroxypropyl intermediate."
+  ],
+  "route_candidate_count": 3,
+  "reviewed_route_count": 3,
+  "stitched_route_count": 0,
+  "artifact_directory": "results\\propranolol\\raw\\synthex_propranolol_20261218\\run",
+  "artifact_files": [
+    "manifest.json",
+    "strategies.json",
+    "routes.json",
+    "reviewed_routes.json",
+    "analyses.json",
+    "stitched_routes.json"
+  ],
+  "initial_attempt": {
+    "exit_code": 2,
+    "error": "[15:42:35] SMILES Parse Error: syntax error while parsing: *Si(C)(C)C\n[15:42:35] SMILES Parse Error: Failed parsing SMILES '*Si(C)(C)C' for input: '*Si(C)(C)C'\nsynthex: error: 'cp949' codec can't encode character '\\u2013' in position 2365: illegal multibyte sequence",
+    "recovered_by": "resume with PYTHONUTF8=1 and PYTHONIOENCODING=utf-8; final manifest status complete"
+  },
+  "interpretation": "SynthEx execution completed, but the route review flags a target/core mismatch and no stitched route was produced; do not treat these route candidates as a valid synthesis plan."
+}

@@ -1,0 +1,31 @@
+{
+  "method": "PM7 OPT AUX",
+  "runs": [
+    {
+      "structure_type": "neutral",
+      "status": "COMPLETED",
+      "input": "analysis\\mopac_charges_20261218\\outputs\\auxiliary\\propranolol_neutral.mop",
+      "stdout_log": "analysis\\mopac_charges_20261218\\logs\\auxiliary\\propranolol_neutral_stdout.log",
+      "stderr_log": "analysis\\mopac_charges_20261218\\logs\\auxiliary\\propranolol_neutral_stderr.log",
+      "started_unix": 1797605635.1736069,
+      "exit_code": 0,
+      "output_file": "analysis\\mopac_charges_20261218\\outputs\\auxiliary\\propranolol_neutral.out",
+      "auxiliary_file": "analysis\\mopac_charges_20261218\\outputs\\auxiliary\\propranolol_neutral.aux",
+      "finished_unix": 1797605637.2181,
+      "evidence": "JOB ENDED NORMALLY; FINAL HEAT OF FORMATION present; AUX ATOM_CHARGES extracted"
+    },
+    {
+      "structure_type": "protonated",
+      "status": "COMPLETED",
+      "input": "analysis\\mopac_charges_20261218\\outputs\\auxiliary\\propranolol_protonated.mop",
+      "stdout_log": "analysis\\mopac_charges_20261218\\logs\\auxiliary\\propranolol_protonated_stdout.log",
+      "stderr_log": "analysis\\mopac_charges_20261218\\logs\\auxiliary\\propranolol_protonated_stderr.log",
+      "started_unix": 1797605637.2181,
+      "exit_code": 0,
+      "output_file": "analysis\\mopac_charges_20261218\\outputs\\auxiliary\\propranolol_protonated.out",
+      "auxiliary_file": "analysis\\mopac_charges_20261218\\outputs\\auxiliary\\propranolol_protonated.aux",
+      "finished_unix": 1797605641.180401,
+      "evidence": "JOB ENDED NORMALLY; FINAL HEAT OF FORMATION present; AUX ATOM_CHARGES extracted"
+    }
+  ]
+}

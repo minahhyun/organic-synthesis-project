@@ -1,0 +1,23 @@
+{
+  "target_smiles": "CC(C)NCC(O)COc1cccc2ccccc12",
+  "target_in_original_stock": false,
+  "aizynthfinder_version": "4.4.1",
+  "policy": "uspto",
+  "search_limits": {
+    "iterations": 100,
+    "seconds": 14.328776597976685,
+    "max_transforms": 6,
+    "seed": null
+  },
+  "route_count": 6,
+  "stock_solved_multistep_route_count": 0,
+  "selected_stock_sources": [
+    "zinc"
+  ],
+  "catalog_entry_count": 2,
+  "statistics": {
+    "number_of_routes": 107,
+    "number_of_solved_routes": 36
+  },
+  "note": "CLI exported route trees; multistep count is among exported solved trees only."
+}

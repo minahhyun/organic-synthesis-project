@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "checked_at_utc": "2026-12-15T05:00:39.688358+00:00",
+  "target": "results\\propranolol",
+  "tools": {
+    "AiZynthFinder": {
+      "status": "incomplete",
+      "schema_status": "invalid",
+      "schema_errors": [
+        "route_reactions.json: [Errno 2] No such file or directory: 'C:\\\\Users\\\\DS\\\\organic-synthesis-project\\\\results\\\\propranolol\\\\raw\\\\route_reactions.json'",
+        "aizynth_summary.json: [Errno 2] No such file or directory: 'C:\\\\Users\\\\DS\\\\organic-synthesis-project\\\\results\\\\propranolol\\\\raw\\\\aizynth_summary.json'",
+        "aizynth_plain_summary.json: [Errno 2] No such file or directory: 'C:\\\\Users\\\\DS\\\\organic-synthesis-project\\\\results\\\\propranolol\\\\raw\\\\aizynth_plain_summary.json'",
+        "aizynth_route.json: [Errno 2] No such file or directory: 'C:\\\\Users\\\\DS\\\\organic-synthesis-project\\\\results\\\\propranolol\\\\raw\\\\aizynth_route.json'",
+        "aizynth_catalog_stock.json: [Errno 2] No such file or directory: 'C:\\\\Users\\\\DS\\\\organic-synthesis-project\\\\results\\\\propranolol\\\\raw\\\\aizynth_catalog_stock.json'"
+      ],
+      "execution_status": "not_recorded",
+      "run_evidence": null,
+      "required_files": [
+        "aizynth_summary.json",
+        "aizynth_plain_summary.json",
+        "aizynth_route.json",
+        "aizynth_catalog_stock.json",
+        "route_reactions.json"
+      ],
+      "present_files": [],
+      "missing_files": [
+        "aizynth_summary.json",
+        "aizynth_plain_summary.json",
+        "aizynth_route.json",
+        "aizynth_catalog_stock.json",
+        "route_reactions.json"
+      ],
+      "execution_claim": "not_inferred_from_file_presence"
+    },
+    "ASKCOS": {
+      "status": "incomplete",
+      "schema_status": "invalid",
+      "schema_errors": [
+        "askcos_raw.json: [Errno 2] No such file or directory: 'C:\\\\Users\\\\DS\\\\organic-synthesis-project\\\\results\\\\propranolol\\\\raw\\\\askcos_raw.json'"
+      ],
+      "execution_status": "not_recorded",
+      "run_evidence": null,
+      "required_files": [
+        "askcos_raw.json"
+      ],
+      "present_files": [],
+      "missing_files": [
+        "askcos_raw.json"
+      ],
+      "execution_claim": "not_inferred_from_file_presence"
+    },
+    "Parrot": {
+      "status": "incomplete",
+      "schema_status": "valid",
+      "schema_errors": [],
+      "execution_status": "not_recorded",
+      "run_evidence": null,
+      "required_files": [
+        "parrot_raw.csv"
+      ],
+      "present_files": [],
+      "missing_files": [
+        "parrot_raw.csv"
+      ],
+      "execution_claim": "not_inferred_from_file_presence"
+    },
+    "RXN Yield": {
+      "status": "incomplete",
+      "schema_status": "valid",
+      "schema_errors": [],
+      "execution_status": "not_recorded",
+      "run_evidence": null,
+      "required_files": [
+        "rxn_yield_route_results.json"
+      ],
+      "present_files": [],
+      "missing_files": [
+        "rxn_yield_route_results.json"
+      ],
+      "execution_claim": "not_inferred_from_file_presence"
+    },
+    "DRFP": {
+      "status": "incomplete",
+      "schema_status": "valid",
+      "schema_errors": [],
+      "execution_status": "not_recorded",
+      "run_evidence": null,
+      "required_files": [
+        "drfp_fingerprints.json"
+      ],
+      "present_files": [],
+      "missing_files": [
+        "drfp_fingerprints.json"
+      ],
+      "execution_claim": "not_inferred_from_file_presence"
+    },
+    "SynthEx": {
+      "status": "incomplete",
+      "schema_status": "valid",
+      "schema_errors": [],
+      "execution_status": "not_recorded",
+      "run_evidence": null,
+      "required_files": [
+        "synthex_raw.json"
+      ],
+      "present_files": [],
+      "missing_files": [
+        "synthex_raw.json"
+      ],
+      "execution_claim": "not_inferred_from_file_presence"
+    }
+  },
+  "collector": {
+    "status": "blocked_missing_or_invalid_outputs",
+    "optional_yield_files_present": [],
+    "optional_yield_schema_errors": [],
+    "missing_project_files": [
+      "names.json"
+    ],
+    "legacy_schema_errors": [],
+    "note": "Yield-BERT and DRFP-based yield-model files are optional; they are distinct from the six required tools' outputs."
+  },
+  "run_log_file": null,
+  "manifest_staged_files": []
+}

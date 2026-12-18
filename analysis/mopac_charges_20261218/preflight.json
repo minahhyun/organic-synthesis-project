@@ -1,0 +1,47 @@
+{
+  "project_mopac_configuration_found": false,
+  "basis_for_method": "MOPAC project files were not found. Installed MOPAC v23.2.5 and [external local path omitted] were inspected; that example uses PM7 OPT. PM7 method reused; CHARGES and charge keyword added for requested analysis.",
+  "mopac_version": "23.2.5",
+  "structures": [
+    {
+      "molecule_name": "Propranolol Neutral form",
+      "structure_type": "neutral",
+      "smiles": "CC(C)NCC(O)COc1cccc2ccccc12",
+      "molecular_formula": "C16H21NO2",
+      "atom_count_including_H": 40,
+      "hydrogen_count": 21,
+      "heavy_atom_count": 19,
+      "total_formal_charge": 0,
+      "nitrogen_atom_index_1based": 4,
+      "nitrogen_formal_charge": 0,
+      "nitrogen_heavy_neighbors": 2,
+      "nitrogen_hydrogens": 1,
+      "input_sdf": "analysis\\mopac_charges_20261218\\inputs\\propranolol_neutral.sdf",
+      "input_mop": "analysis\\mopac_charges_20261218\\inputs\\propranolol_neutral.mop",
+      "mopac_keyword": "PM7 OPT CHARGES CHARGE=0",
+      "calculation_status": "NOT_RUN"
+    },
+    {
+      "molecule_name": "Propranolol Protonated form",
+      "structure_type": "protonated",
+      "smiles": "CC(C)[NH2+]CC(O)COc1cccc2ccccc12",
+      "molecular_formula": "C16H22NO2+",
+      "atom_count_including_H": 41,
+      "hydrogen_count": 22,
+      "heavy_atom_count": 19,
+      "total_formal_charge": 1,
+      "nitrogen_atom_index_1based": 4,
+      "nitrogen_formal_charge": 1,
+      "nitrogen_heavy_neighbors": 2,
+      "nitrogen_hydrogens": 2,
+      "input_sdf": "analysis\\mopac_charges_20261218\\inputs\\propranolol_protonated.sdf",
+      "input_mop": "analysis\\mopac_charges_20261218\\inputs\\propranolol_protonated.mop",
+      "mopac_keyword": "PM7 OPT CHARGES CHARGE=1",
+      "calculation_status": "NOT_RUN"
+    }
+  ],
+  "structural_preflight": "PASS",
+  "same_heavy_atom_connectivity": true,
+  "only_added_proton_and_N_charge_changed": true,
+  "source_input_sha256": "bf2884dbd7d22b37381bb015d67c995d16cad8510896f9cf6165dbb5a54596f2"
+}

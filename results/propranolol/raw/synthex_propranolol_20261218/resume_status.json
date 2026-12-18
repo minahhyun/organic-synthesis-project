@@ -1,0 +1,8 @@
+{
+  "exit_code": 0,
+  "target_smiles": "CC(C)NCC(O)COc1cccc2ccccc12",
+  "provider": "upstage",
+  "model": "solar-pro4",
+  "credential_lookup": "successful; key excluded",
+  "utf8_console": true
+}

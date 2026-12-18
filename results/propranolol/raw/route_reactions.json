@@ -1,0 +1,9 @@
+[
+  {
+    "forward_step": 1,
+    "unique_reaction_id": "propranolol-aizynth-top1-step1",
+    "forward_reaction_smiles": "CC(C)N1CC(O)C1.Oc1cccc2ccccc12>>CC(C)NCC(O)COc1cccc2ccccc12",
+    "supported_reaction_class": "0.0 Unrecognized",
+    "retrosynthetic_depth": 1
+  }
+]

@@ -1,0 +1,10 @@
+{
+  "exit_code": 2,
+  "target_smiles": "CC(C)NCC(O)COc1cccc2ccccc12",
+  "provider": "upstage",
+  "model": "solar-pro4",
+  "credential_lookup": "successful; key excluded",
+  "repository_branch": "submission",
+  "repository_revision": "e4ff392ef0e9bdd58799922444901d6e76e5e6fd",
+  "repository_dirty": true
+}

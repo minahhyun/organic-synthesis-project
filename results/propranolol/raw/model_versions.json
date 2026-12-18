@@ -1,0 +1,53 @@
+{
+  "recorded_at_utc": "2026-12-18T07:11:31.219521+00:00",
+  "AiZynthFinder": {
+    "repository": "https://github.com/MolecularAI/aizynthfinder",
+    "version": "4.4.1",
+    "model_assets": "[external local path omitted]"
+  },
+  "SynthEx": {
+    "repository": "https://github.com/schwallergroup/synthex/tree/submission",
+    "branch": "submission",
+    "revision": "e4ff392ef0e9bdd58799922444901d6e76e5e6fd",
+    "dirty": true,
+    "provider": "Upstage",
+    "model": "solar-pro4"
+  },
+  "ASKCOS Context Recommender": {
+    "repository": "https://gitlab.com/mlpds_mit/askcosv2/context_recommender",
+    "branch": "main",
+    "revision": "d3422bf7681d6dd62abec214ac2ddbb319d6031f",
+    "dirty": false,
+    "python": "3.8.20",
+    "tensorflow": "2.7.4",
+    "execution": "local FastAPI service (Docker Desktop unavailable)",
+    "models": [
+      "v2 GRAPH",
+      "v2 FP"
+    ]
+  },
+  "Parrot": {
+    "repository": "https://github.com/wangxr0526/Parrot",
+    "branch": "master",
+    "revision": "0fb2325567e21011589641544e32427c8244e2a9",
+    "dirty": true,
+    "inference_source": "[external local path omitted]",
+    "model_checkpoint": "[external local path omitted]",
+    "model_data": "[external local path omitted]",
+    "compatibility": "Windows serial apply + pandas DataFrame.append compatibility shim; repository source unchanged"
+  },
+  "RXN Yield": {
+    "repository": "https://github.com/rxn4chemistry/rxn_yields",
+    "branch": "master",
+    "revision": "d9e6b87ce1b881978490d68bfc00021e3b48127a",
+    "dirty": true,
+    "checkpoint": "[external local path omitted]"
+  },
+  "DRFP": {
+    "repository": "https://github.com/reymond-group/drfp",
+    "branch": "main",
+    "revision": "f3b713446a3c869d56d1f40ae4884e5ade796c83",
+    "dirty": false,
+    "execution": "source imported from drfp/src; 2048-bit fingerprint"
+  }
+}

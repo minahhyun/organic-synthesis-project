@@ -1,0 +1,27 @@
+{
+  "mopac_version": "23.2.5",
+  "runs": [
+    {
+      "structure_type": "neutral",
+      "input_copy": "analysis\\mopac_charges_20261218\\outputs\\propranolol_neutral.mop",
+      "stdout_log": "analysis\\mopac_charges_20261218\\logs\\propranolol_neutral_stdout.log",
+      "stderr_log": "analysis\\mopac_charges_20261218\\logs\\propranolol_neutral_stderr.log",
+      "status": "COMPLETED",
+      "started_unix": 1797605580.818402,
+      "exit_code": 0,
+      "finished_unix": 1797605580.9844394,
+      "output_file": "analysis\\mopac_charges_20261218\\outputs\\propranolol_neutral.out"
+    },
+    {
+      "structure_type": "protonated",
+      "input_copy": "analysis\\mopac_charges_20261218\\outputs\\propranolol_protonated.mop",
+      "stdout_log": "analysis\\mopac_charges_20261218\\logs\\propranolol_protonated_stdout.log",
+      "stderr_log": "analysis\\mopac_charges_20261218\\logs\\propranolol_protonated_stderr.log",
+      "status": "COMPLETED",
+      "started_unix": 1797605580.9854445,
+      "exit_code": 0,
+      "finished_unix": 1797605581.0073717,
+      "output_file": "analysis\\mopac_charges_20261218\\outputs\\propranolol_protonated.out"
+    }
+  ]
+}

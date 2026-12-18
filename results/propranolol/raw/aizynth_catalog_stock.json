@@ -1,0 +1,14 @@
+{
+  "entries": [
+    {
+      "smiles": "CC(C)N1CC(O)C1",
+      "catalog_source": "zinc",
+      "catalog_product_id": null
+    },
+    {
+      "smiles": "Oc1cccc2ccccc12",
+      "catalog_source": "zinc",
+      "catalog_product_id": null
+    }
+  ]
+}

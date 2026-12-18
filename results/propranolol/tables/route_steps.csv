@@ -1,0 +1,2 @@
+﻿forward_step,id,reaction_class_ko,reactants,product,policy_probability,aizynth_template_label,reactant_stock
+1,propranolol-aizynth-top1-step1,분류 미지정(AiZynthFinder 출력),N-이소프로필아제티딘-3-올 + 1-나프톨,프로프라놀롤,0.611,0.0 Unrecognized,N-이소프로필아제티딘-3-올: 공급자 카탈로그 기록(zinc None); 1-나프톨: 공급자 카탈로그 기록(zinc None)

@@ -1,0 +1,56 @@
+{
+  "mopac_version": "23.2.5",
+  "runs": [
+    {
+      "structure_type": "neutral",
+      "input_copy": "analysis\\mopac_charges_20261218\\outputs\\propranolol_neutral.mop",
+      "stdout_log": "analysis\\mopac_charges_20261218\\logs\\propranolol_neutral_stdout.log",
+      "stderr_log": "analysis\\mopac_charges_20261218\\logs\\propranolol_neutral_stderr.log",
+      "status": "INVALID_INPUT",
+      "started_unix": 1797605580.818402,
+      "exit_code": 0,
+      "finished_unix": 1797605580.9844394,
+      "output_file": "analysis\\mopac_charges_20261218\\outputs\\propranolol_neutral.out",
+      "note": "Exit code was 0, but .out reports badly positioned hydrogens and omits the first atom from its coordinate list; no charges accepted."
+    },
+    {
+      "structure_type": "protonated",
+      "input_copy": "analysis\\mopac_charges_20261218\\outputs\\propranolol_protonated.mop",
+      "stdout_log": "analysis\\mopac_charges_20261218\\logs\\propranolol_protonated_stdout.log",
+      "stderr_log": "analysis\\mopac_charges_20261218\\logs\\propranolol_protonated_stderr.log",
+      "status": "INVALID_INPUT",
+      "started_unix": 1797605580.9854445,
+      "exit_code": 0,
+      "finished_unix": 1797605581.0073717,
+      "output_file": "analysis\\mopac_charges_20261218\\outputs\\propranolol_protonated.out",
+      "note": "Exit code was 0, but .out reports badly positioned hydrogens and omits the first atom from its coordinate list; no charges accepted."
+    }
+  ],
+  "first_attempt_invalid_reason": "MOPAC requires a comment line after the title. The original generated input omitted it, so the first coordinate line was consumed as the comment line. This was an input-format issue; molecular structures were not changed.",
+  "corrected_runs": [
+    {
+      "structure_type": "neutral",
+      "input_copy": "analysis\\mopac_charges_20261218\\outputs\\corrected\\propranolol_neutral.mop",
+      "stdout_log": "analysis\\mopac_charges_20261218\\logs\\corrected\\propranolol_neutral_stdout.log",
+      "stderr_log": "analysis\\mopac_charges_20261218\\logs\\corrected\\propranolol_neutral_stderr.log",
+      "status": "COMPLETED_FORMAL_CHARGE_CHECK_ONLY_NO_SCF",
+      "started_unix": 1797605602.9498603,
+      "exit_code": 0,
+      "finished_unix": 1797605602.981071,
+      "output_file": "analysis\\mopac_charges_20261218\\outputs\\corrected\\propranolol_neutral.out"
+    },
+    {
+      "structure_type": "protonated",
+      "input_copy": "analysis\\mopac_charges_20261218\\outputs\\corrected\\propranolol_protonated.mop",
+      "stdout_log": "analysis\\mopac_charges_20261218\\logs\\corrected\\propranolol_protonated_stdout.log",
+      "stderr_log": "analysis\\mopac_charges_20261218\\logs\\corrected\\propranolol_protonated_stderr.log",
+      "status": "COMPLETED_FORMAL_CHARGE_CHECK_ONLY_NO_SCF",
+      "started_unix": 1797605602.9830718,
+      "exit_code": 0,
+      "finished_unix": 1797605603.0156147,
+      "output_file": "analysis\\mopac_charges_20261218\\outputs\\corrected\\propranolol_protonated.out"
+    }
+  ],
+  "first_attempt_status": "INVALID_INPUT_FORMAT; outputs retained and excluded",
+  "interpretation": "CHARGES keyword returns formal charged-atom listing and stops before SCF. Separate PM7 OPT AUX runs completed for Mulliken partial charges."
+}

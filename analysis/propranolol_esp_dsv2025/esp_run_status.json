@@ -1,0 +1,26 @@
+{
+  "runs": [
+    {
+      "structure_type": "neutral",
+      "mopac_method": "AM1 OPT ESP PLOTESP AUX",
+      "charge": 0,
+      "input": "analysis\\propranolol_esp_dsv2025\\outputs\\propranolol_neutral_esp.mop",
+      "status": "COMPLETED",
+      "started_unix": 1797605969.9957519,
+      "exit_code": 0,
+      "finished_unix": 1797605972.9462686,
+      "output_file": "analysis\\propranolol_esp_dsv2025\\outputs\\propranolol_neutral_esp.out"
+    },
+    {
+      "structure_type": "protonated",
+      "mopac_method": "AM1 OPT ESP PLOTESP AUX",
+      "charge": 1,
+      "input": "analysis\\propranolol_esp_dsv2025\\outputs\\propranolol_protonated_esp.mop",
+      "status": "COMPLETED",
+      "started_unix": 1797605972.9472675,
+      "exit_code": 0,
+      "finished_unix": 1797605974.8851311,
+      "output_file": "analysis\\propranolol_esp_dsv2025\\outputs\\propranolol_protonated_esp.out"
+    }
+  ]
+}

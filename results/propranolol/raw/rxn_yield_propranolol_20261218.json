@@ -1,0 +1,10 @@
+{
+  "model": "rxn4chemistry/rxn_yields Yield-BERT",
+  "checkpoint": "[external local path omitted]",
+  "dataset_variant": "USPTO gram-scale, smoothed labels, random test split, pretrained, epoch 2",
+  "raw_model_output": -1.1916269063949585,
+  "output_scale": "Raw regression output; numeric scale is not converted or confirmed as a percentage",
+  "applicable": false,
+  "applicability_reason": "Automated route reaction has not been confirmed in the model domain; target is a route proposal and no experiment was performed.",
+  "reaction_smiles": "CC(C)N1CC(O)C1.Oc1cccc2ccccc12>>CC(C)NCC(O)COc1cccc2ccccc12"
+}
