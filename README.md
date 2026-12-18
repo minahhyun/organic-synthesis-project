@@ -16,7 +16,8 @@
 
 ## 보고서와 주요 분석 자료
 
-- 최종 보고서: [PDF](report/propranolol_report_ko_mopac_epi_20261219.pdf) · [DOCX](report/propranolol_report_ko_mopac_epi_20261219.docx)
+- 제출용 최종 보고서: [PDF](report/propranolol_report_ko_mopac_epi_20261219_submission.pdf) · [DOCX](report/propranolol_report_ko_mopac_epi_20261219_submission.docx)
+- 이전 공개 보고서: [PDF](report/propranolol_report_ko_mopac_epi_20261219.pdf) · [DOCX](report/propranolol_report_ko_mopac_epi_20261219.docx)
 - 보고서에 포함된 그림: [AiZynthFinder 경로 그림](report/figures/fig1_route.png), [조건 후보 그림](report/figures/fig2_conditions.png), [중성형 표면 그림](report/figures/propranolol_neutral.png), [양성자화형 표면 그림](report/figures/propranolol_protonated.png)
 - MOPAC PM7 전하 결과: [분자 요약 CSV](results/propranolol/mopac_molecule_summary_PM7_20261219.csv), [원자별 전하 CSV](results/propranolol/mopac_atom_charges_PM7_20261219.csv), `analysis/mopac_charges_20261218/outputs/auxiliary/`
 - MOPAC ESP 준비 자료: `analysis/propranolol_esp_dsv2025/ready_for_discovery_studio/`의 SDF·GRD·MOPAC 출력
